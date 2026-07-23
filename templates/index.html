@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Art Generator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎨 AI Art Generator</h1>
+
+    <p class="subtitle">Enter a prompt to generate AI art.</p>
+
+    <form id="artForm" action="/generate" method="POST">
+
+    <input
+        type="text"
+        name="prompt"
+        placeholder="Example: children playing in rain"
+        required>
+
+    <br><br>
+
+    <label for="style"><strong>Choose Art Style:</strong></label>
+
+    <br><br>
+
+    <select name="style" id="style">
+
+        <option value="Realistic">Realistic</option>
+        <option value="Anime">Anime</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Cyberpunk">Cyberpunk</option>
+        <option value="Watercolor">Watercolor</option>
+        <option value="Pixar">Pixar</option>
+
+    </select>
+
+    <div class="buttons">
+
+        <button id="generateBtn" class="generate" type="submit">
+            🚀 Generate Image
+        </button>
+
+    </div>
+
+</form>
+
+    <div class="image-box">
+
+        {% if image %}
+
+        <div>
+
+           <p><strong>Style:</strong> {{ style }}</p>
+           <p><strong>Prompt:</strong> {{ prompt }}</p>
+
+            <img src="{{ url_for('static', filename='generated/output.jpg') }}">
+
+            <br><br>
+
+            <a href="{{ url_for('static', filename='generated/output.jpg') }}"
+               download
+               class="download-btn">
+               📥 Download Image
+            </a>
+
+        </div>
+
+        {% else %}
+
+        <p>Generated image will appear here.</p>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+<script>
+document.getElementById("artForm").addEventListener("submit", function () {
+
+    const btn = document.getElementById("generateBtn");
+
+    btn.innerHTML = "⏳ Generating...";
+    btn.disabled = true;
+
+});
+</script>
+
+</body>
+</html>

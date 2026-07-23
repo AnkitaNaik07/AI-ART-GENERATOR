@@ -1,0 +1,118 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#141E30,#243B55);
+    color:white;
+}
+
+.container{
+    width:80%;
+    max-width:900px;
+    margin:40px auto;
+    text-align:center;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#d0d0d0;
+    margin-bottom:30px;
+}
+
+input{
+    width:80%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    outline:none;
+}
+
+.buttons{
+    margin-top:20px;
+}
+
+button{
+    padding:12px 30px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    color:white;
+    transition:.3s;
+}
+
+.generate{
+    background:#00b894;
+}
+
+.generate:hover{
+    background:#019875;
+}
+
+.random{
+    background:#6c5ce7;
+}
+
+.random:hover{
+    background:#5847d4;
+}
+
+.image-box{
+    margin-top:35px;
+    min-height:420px;
+    border:2px dashed rgba(255,255,255,.3);
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.image-box img{
+    max-width:100%;
+    max-height:500px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.download-btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#0984e3;
+    color:white;
+    text-decoration:none;
+    padding:12px 30px;
+    border-radius:8px;
+}
+
+.download-btn:hover{
+    background:#0873c4;
+}
+
+.download-btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#0984e3;
+    color:white;
+    text-decoration:none;
+    padding:12px 30px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.download-btn:hover{
+    background:#0873c4;
+}
+
+select{
+    padding:10px;
+    font-size:16px;
+    border-radius:8px;
+    border:none;
+    margin-top:10px;
+}
